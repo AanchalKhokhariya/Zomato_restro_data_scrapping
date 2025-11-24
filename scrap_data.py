@@ -120,8 +120,7 @@ for index, entry in enumerate(restaurant_links):
         "Meals": meals
     }
 
-    # Write incrementally (safe on crashes)
-    with open("FINAL_FILE.json", "w", encoding="utf-8") as f:
+    with open("scarped_restro_data.json", "w", encoding="utf-8") as f:
         json.dump(final_data, f, indent=4, ensure_ascii=False)
 
     print(f"{key} saved successfully!")

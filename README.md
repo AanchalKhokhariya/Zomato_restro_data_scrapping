@@ -39,9 +39,8 @@ This script:
 
 ## Output Files
 
-- **restaurant.json** – Contains all collected restaurant URLs  
-- **FINAL_FILE.json** – Contains detailed scraped data (updated continuously)  
-- **Zomato_final_data.json** – Final combined data after scraping completes
+- **scraped_restro_lonks.json** – Contains all collected restaurant URLs  
+- **scraped_restro_data.json** – Contains detailed scraped data of zomato restaurants(updated continuously)  
 
 ---
 

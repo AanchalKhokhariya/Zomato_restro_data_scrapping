@@ -65,7 +65,7 @@ for idx, ele in enumerate(links, start=1):
     })
     print(restaurant_data)
 
-with open("restaurant.json", "w", encoding="utf-8") as f:
+with open("scraped_restro_links.json", "w", encoding="utf-8") as f:
     json.dump(restaurant_data, f, indent=4, ensure_ascii=False)
 
 print("\nSaved JSON to restaurants.json")
