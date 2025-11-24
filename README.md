@@ -21,7 +21,7 @@ This script:
 
 This script:
 
-- Reads URLs from `restaurant.json`
+- Reads URLs from `scraped_restro_links.json`
 - Opens each restaurant page
 - Scrapes the following:
   - Restaurant Name  
@@ -32,14 +32,14 @@ This script:
   - Delivery Rating  
   - Menu Image URL  
   - List of Menu Items (name + price)
-- Saves data incrementally into `FINAL_FILE.json`
+- Saves data incrementally into `scraped_restro_data.json`
 - Skips restaurants that were already scraped to avoid duplicates
 
 ---
 
 ## Output Files
 
-- **scraped_restro_lonks.json** – Contains all collected restaurant URLs  
+- **scraped_restro_links.json** – Contains all collected restaurant URLs  
 - **scraped_restro_data.json** – Contains detailed scraped data of zomato restaurants(updated continuously)  
 
 ---
