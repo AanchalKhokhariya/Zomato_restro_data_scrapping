@@ -13,7 +13,7 @@ This script:
 - Applies the Pure Veg filter
 - Scrolls until all restaurant cards are loaded
 - Collects each restaurant's URL
-- Saves the collected URLs into `restaurant.json`
+- Saves the collected URLs into `scraped_restro_links.json`
 
 ---
 
